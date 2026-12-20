@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>4.0</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Toolina PAD XML</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description data for MyEnhancer.</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Toolina</Company_Name>
+    <Address_1></Address_1>
+    <Address_2></Address_2>
+    <City_Town></City_Town>
+    <State_Province></State_Province>
+    <Zip_Postal_Code></Zip_Postal_Code>
+    <Country></Country>
+    <Company_WebSite_URL>https://myenhancer.com/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Toolina</Author_First_Name>
+      <Author_Last_Name />
+      <Author_Email>develop@toolina.com</Author_Email>
+      <Contact_First_Name>Toolina</Contact_First_Name>
+      <Contact_Last_Name />
+      <Contact_Email>develop@toolina.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email>develop@toolina.com</Sales_Email>
+      <Support_Email>support@myenhancer.com</Support_Email>
+      <General_Email>support@myenhancer.com</General_Email>
+      <Sales_Phone />
+      <Support_Phone />
+      <General_Phone />
+      <Fax_Phone />
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>MyEnhancer</Program_Name>
+    <Program_Version>1.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>21</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Cost_Other_Code></Program_Cost_Other_Code>
+    <Program_Cost_Other>Optional purchased credits or subscription for Pro and batch processing</Program_Cost_Other>
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Install_Support>No Install Support</Program_Install_Support>
+    <Program_OS_Support>Windows 11,Windows 10,Windows 8,Windows 7,macOS,Linux,Web-based</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info></Program_Change_Info>
+    <Program_Specific_Category>Graphic Apps</Program_Specific_Category>
+    <Program_Category_Class>Graphic Apps::Editors</Program_Category_Class>
+    <Program_System_Requirements>A current web browser and Internet access. No software installation is required.</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes />
+      <File_Size_K>0</File_Size_K>
+      <File_Size_MB>0</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>AI photo enhancer, photo restoration, image upscaler, photo colorizer, unblur photo</Keywords>
+      <Char_Desc_45>AI photo enhancer and restorer in a browser.</Char_Desc_45>
+      <Char_Desc_80>Enhance, upscale, unblur, restore and colorize photos online.</Char_Desc_80>
+      <Char_Desc_250>MyEnhancer is a browser-based AI photo enhancer. Upscale, sharpen, unblur and restore photos with Standard or Pro options, compare before and after, and download PNG, JPG or WebP.</Char_Desc_250>
+      <Char_Desc_450>MyEnhancer is a browser-based AI photo enhancer. Upload an image, choose Standard or Pro, review the credit cost, compare before and after, then download. Standard processes copies up to 2 megapixels using daily credits; Pro handles up to 24 megapixels with purchased or subscription credits. Tools include sharpening, denoising, upscaling, unblurring, restoration and colorization. Supports common still-image formats; exports PNG, JPG or WebP.</Char_Desc_450>
+      <Char_Desc_2000>MyEnhancer is a browser-based AI photo enhancer for improving the quality of existing photos. Upload a supported still image, choose Standard or Pro enhancement, review the credit cost, and compare the enhanced result with the original before downloading. The Standard version processes a photo copy at up to 2 megapixels and is intended for everyday enhancement using available daily credits. The Pro version supports higher-resolution input up to 24 megapixels and uses purchased or subscription credits. Available enhancement workflows include sharpening soft details, noise reduction, upscaling, unblurring, photo restoration, and colorizing old photographs. Supported input formats include JPEG, PNG, WebP, HEIC, AVIF, GIF, BMP and TIFF; static images are limited to 32 MiB and up to 100 megapixels, while processing copies are resized to fit the selected version. Photos are not published in a public gallery, and the site explains that images and settings are sent to third-party image services to complete the requested task. Output can be downloaded as PNG, JPG or WebP. No software installation is required; use a current web browser. The official website is https://myenhancer.com/, where current features, credits, pricing and privacy details are available.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://myenhancer.com/</Application_Info_URL>
+      <Application_Order_URL>https://myenhancer.com/pricing</Application_Order_URL>
+      <Application_Screenshot_URL>https://storage.myenhancer.com/static/5a5e0321bcacd0eb/og/photo-enhancer.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://storage.myenhancer.com/static/5a5e0321bcacd0eb/logo.svg</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/toolina-dev/three-practical-ai-tools/main/myenhnancer-pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://myenhancer.com/</Primary_Download_URL>
+      <Secondary_Download_URL />
+      <Additional_Download_URL_1 />
+      <Additional_Download_URL_2 />
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
