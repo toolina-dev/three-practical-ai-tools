@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Check Photo Metadata and Remove AI Source Tags Before Posting | Remove AI Label</title>
+<meta name="description" content="A practical guide to checking photo metadata, understanding AI source labels and C2PA limits, and removing editable AI tags from a local copy before sharing.">
+<meta name="robots" content="index,follow">
+<style>
+:root{color-scheme:light;--ink:#17211f;--muted:#53635f;--line:#d9e4e0;--paper:#ffffff;--wash:#f2f8f5;--accent:#0f766e;--accent-ink:#ffffff}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#f4faf7 0,#fff 300px);color:var(--ink);font:16px/1.7 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+main{max-width:800px;margin:0 auto;padding:44px 22px 64px}
+.kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(32px,5vw,44px);line-height:1.12;margin:12px 0 16px;letter-spacing:-.02em}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:26px;line-height:1.25;margin:38px 0 12px}
+h3{font-size:17px;margin:22px 0 6px}
+p{margin:0 0 16px}
+.lede{font-size:19px;color:#31423e}
+a{color:var(--accent);text-underline-offset:3px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 8px}
+.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--accent);color:var(--accent-ink);font-weight:700;text-decoration:none}
+.btn.secondary{background:#fff;color:var(--accent);border:1px solid var(--line)}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0;box-shadow:0 6px 24px rgba(15,118,110,.06)}
+.steps{margin:18px 0;padding-left:22px}
+.steps li{margin:0 0 12px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+th{background:var(--wash);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.note{font-size:14px;color:var(--muted)}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+ul{margin:0 0 16px;padding-left:22px}
+li{margin:0 0 7px}
+</style>
+</head>
+<body>
+<main>
+<div class="kicker">Photo metadata guide</div>
+<h1>How to check photo metadata and remove AI source tags before posting</h1>
+<p class="lede">When you edit a photo with an AI tool, the exported file can carry metadata tags that describe how the image was made. This guide explains what those tags are, what can honestly be changed, and how to inspect a copy before you share it.</p>
+<div class="cta">
+<a class="btn" href="https://remove-ai-label.app/">Inspect a photo free with Remove AI Label</a>
+<a class="btn secondary" href="https://remove-ai-label.app/pricing">See what is free</a>
+</div>
+
+<h2>What an "AI label" in a photo actually is</h2>
+<p>A photo file can include more than pixels. Cameras and editors write EXIF, XMP and IPTC metadata alongside the image. Some of those fields describe the device and settings; others can record an AI source, such as a value in the XMP <em>DigitalSourceType</em> field. A platform may read such a tag when you upload the file.</p>
+<p>It helps to separate three things that people call labels:</p>
+<ul>
+<li><strong>Editable metadata tags</strong> inside the file, such as supported AI source values in XMP. These can be changed when you save a copy.</li>
+<li><strong>Visible watermarks or burned-in marks</strong> in the pixels themselves. A metadata remover does not alter these.</li>
+<li><strong>Labels a platform has already attached to a post.</strong> Re-uploading a new copy does not change a post that is already online.</li>
+</ul>
+
+<h2>What the tool can and cannot change</h2>
+<p><a href="https://remove-ai-label.app/">Remove AI Label</a> is a browser-based checker and AI metadata remover. It scans a photo locally, shows what it finds, and writes any changes to a separate copy. The original stays untouched. The table below reflects what the tool reports:</p>
+<table>
+<thead><tr><th>Item</th><th>What happens</th></tr></thead>
+<tbody>
+<tr><td>AI source tags</td><td>Removable: supported AI values can be cleared from the XMP <em>DigitalSourceType</em> field.</td></tr>
+<tr><td>Camera settings and credits</td><td>Checked for changes: camera details, creator credit and copyright information that can be read are compared against the original.</td></tr>
+<tr><td>GPS location</td><td>Reviewed: location data may still be present, so check it yourself before sharing a photo taken at home.</td></tr>
+<tr><td>Content Credentials (C2PA)</td><td>Restricted: editing can invalidate a signature. Files that cannot be safely edited are available for inspection only.</td></tr>
+<tr><td>Watermarks and published posts</td><td>Unchanged: a copy keeps visible watermarks and does not alter a label on an existing post.</td></tr>
+</tbody>
+</table>
+
+<h2>How to remove AI tags from a photo in four steps</h2>
+<ol class="steps">
+<li><strong>Check the photo first.</strong> Open the final exported image, or try a built-in sample. Scanning for editable AI tags is free. The tool accepts JPEG, PNG, WebP and HEIC (converted to JPEG), up to 20 MB and 24 MP per photo.</li>
+<li><strong>Choose which tags to clear.</strong> Review the rows the checker found, check your remaining allowance, and select only the tags you want to remove. Leave creator credits or camera details alone when you need them.</li>
+<li><strong>Review and download the copy.</strong> The tool writes changes to a separate file and rescans it so you can compare the copy against the original before downloading. Read the report row by row: removed, kept and unverified entries are listed separately.</li>
+<li><strong>Re-check after any later edit.</strong> Exporting from another app can add metadata again, so scan the final file after you finish editing.</li>
+</ol>
+<div class="card">
+<p><strong>Privacy and limits:</strong> Photos stay on your device and are processed locally in the browser, not uploaded. Checking any photo is free. Guests can clean and download one photo a day; signed-in free accounts get two cleaned photos a day, reset at 00:00 UTC. A Pro plan adds batch upload of up to 20 photos at a time and 500 monthly credits. See the <a href="https://remove-ai-label.app/pricing">pricing page</a> for current details.</p>
+</div>
+
+<h2>When to leave the metadata alone</h2>
+<p>Metadata is not automatically harmful. It carries the photographer credit, copyright notice and camera information that clients and archives may expect. Removing an AI source tag is a separate decision from stripping a credit or location tag. If you removed a passerby or extended a backdrop with AI, check the file and keep everything that still accurately describes the photo.</p>
+<p>Also remember that an invisible tag is only one signal. A visible watermark, a platform notice or the way an image was made do not change just because a metadata field was cleared. Use the checker before posting, and keep an honest record of what was edited.</p>
+
+<h2>Quick checklist before you post</h2>
+<ul>
+<li>Open the exported file in <a href="https://remove-ai-label.app/">Remove AI Label</a> and run a free scan.</li>
+<li>Confirm which AI source tags are present and whether any editable tag can be cleared.</li>
+<li>Keep creator credit and copyright details that are still true.</li>
+<li>Check GPS location before sharing photos taken near your home.</li>
+<li>Download the separate copy, review the rescan report, and scan once more after any final export.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>Does removing metadata change my original photo?</h3>
+<p>No. The original file is kept, and changes are written to a separate copy that you review before downloading.</p>
+<h3>Can this remove a watermark or a label on an Instagram post?</h3>
+<p>No. Visible watermarks and labels on posts that are already online are outside what the tool changes.</p>
+<h3>Is checking a photo free?</h3>
+<p>Yes. Scanning is free, and the free allowance covers processing a limited number of photos each day; the <a href="https://remove-ai-label.app/">home page</a> shows the current guest and signed-in limits.</p>
+
+<footer>
+<p>This is an independent educational guide about photo metadata. Remove AI Label is a browser tool at <a href="https://remove-ai-label.app/">remove-ai-label.app</a>. No account is required to scan a photo.</p>
+</footer>
+</main>
+</body>
+</html>
